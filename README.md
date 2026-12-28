@@ -15,3 +15,7 @@ Zbirka primera koda i vežbi po programskim jezicima. Spojeno iz više ranijih r
 | [`misc/`](misc/) | Razni edukativni kodovi | Programiranje-Kodovi |
 
 > Materijali su edukativne prirode.
+
+## Licenca
+
+[Apache-2.0](LICENSE). Autor originala je Danijel Jovanović, [Stative Software Solutions](https://stative.nl). Ko deli ovaj rad ili nešto napravljeno od njega, mora da zadrži fajl [NOTICE](NOTICE).
